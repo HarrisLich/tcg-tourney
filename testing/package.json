@@ -1,0 +1,17 @@
+{
+  "name": "tcgtourney-testing",
+  "version": "1.0.0",
+  "description": "Testing suite for TCG Tournament database logic",
+  "main": "scripts/runTests.js",
+  "scripts": {
+    "generate": "node scripts/runTests.js mockdata",
+    "simulate": "node scripts/runTests.js simulate",
+    "test": "node scripts/runTests.js all"
+  },
+  "keywords": ["testing", "tournament", "mock-data"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "uuid": "^9.0.0"
+  }
+}

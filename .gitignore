@@ -1,0 +1,86 @@
+# Claude AI files
+./.claude
+
+# Project specific
+testing/output/
+testing/mockdata/
+
+# Monorepo - ignore node_modules in all subdirectories
+**/node_modules/
+**/node_modules/**
+
+# Monorepo - ignore build outputs in all subdirectories
+**/dist/
+**/build/
+**/.svelte-kit/
+**/.output/
+**/.vercel/
+**/.netlify/
+
+# Monorepo - ignore environment files in all subdirectories
+**/.env
+**/.env.local
+**/.env.development.local
+**/.env.test.local
+**/.env.production.local
+
+# Monorepo - ignore logs in all subdirectories
+**/logs/
+**/*.log
+**/npm-debug.log*
+**/yarn-debug.log*
+**/yarn-error.log*
+**/pnpm-debug.log*
+**/lerna-debug.log*
+
+# Monorepo - ignore coverage in all subdirectories
+**/coverage/
+**/.nyc_output/
+**/*.lcov
+
+# Monorepo - ignore cache directories
+**/.cache/
+**/.parcel-cache/
+**/.eslintcache
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary folders
+tmp/
+temp/
+
+# Database files
+**/*.db
+**/*.sqlite
+**/*.sqlite3
+
+# Upload directories
+**/uploads/
+**/public/uploads/
+
+# Session store
+**/sessions/
+
+# PM2 process files
+**/.pm2/
+
+# Testing artifacts
+**/coverage/
+**/.nyc_output/
+
+# Misc
+**/*.tsbuildinfo

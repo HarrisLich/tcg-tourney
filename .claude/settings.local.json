@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "Bash(npm install:*)",
+      "Bash(mkdir:*)",
+      "Bash(npm run dev:*)",
+      "Bash(PORT=3001 npm run dev)",
+      "Bash(curl http://localhost:3001/database/test)",
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(taskkill:*)",
+      "Bash(curl:*)",
+      "Bash(npm test)",
+      "Bash(node:*)",
+      "Bash(npm create vite@latest client -- --template svelte)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
